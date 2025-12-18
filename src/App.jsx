@@ -13,7 +13,8 @@ function UserProfile() {
 function App () {
 	return (
 		<>
-			<Contact/> rfs
+			<Contact/>
+			{/*rfs*/}
 		{/*	this is a test */}
 		</>
 	)
